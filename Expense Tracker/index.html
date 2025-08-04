@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1><b>7 Stars Square</b></h1>
+        <h2>Expense Tracker Using JavaScript</h2>
+        
+        <!-- Summary Section -->
+        <div class="summary">
+            <h4 id="balance"><i class='bx bx-check' id="check"></i>Balance: <span id="remaining-balance">0</span></h4>
+            <div class="line">
+                <p>Total Income: <br><span id="total-income">0</span></p>
+                <div class="vertical"></div>
+                <p>Total Expenses: <br><span id="total-expenses">0</span></p>
+            </div>
+        </div>
+
+        <!-- Expense Tracker Sections -->
+        <div class="line1">
+            <!-- Expenses Table Section -->
+            <div class="table-section">
+                <div class="section-title" id="expenses">Expenses</div>
+                <table id="entries-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Amount</th>
+                            <th>Type</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="entries-list">
+                     
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="vertical1"></div>
+
+            <div class="form-section">
+                <div class="section-title" id="add-new">Add New</div>
+                <form id="expense-form"><p>Entry Type :</p>
+                    <select id="entry-type" required>
+                        <option value="Income">Income</option>
+                        <option value="Expense">Expense</option>
+                    </select><br><br>
+                    <p>Name :</p><input type="text" id="entry-name" placeholder="Enter name" required><br><br>
+                    <p>Amount :</p><input type="number" id="entry-amount" placeholder="Enter amount" required><br><br>
+                    <button type="submit">Add Entry</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

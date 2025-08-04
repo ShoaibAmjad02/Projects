@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <div class="header">
+        <div class="prev" onclick="changeMonth(-12)">&#10094;</div>
+        <span id="monthYear"></span>
+            <select class="" id="monthSelect">
+                <option>January</option>
+                <option>February</option>
+                <option>March</option>
+                <option>April</option>
+                <option>May</option>
+                <option>June</option>
+                <option>July</option>
+                <option>August</option>
+                <option>September</option>
+                <option>October</option>
+                <option>November</option>
+                <option>December</option>
+            </select>
+        <div class="next" onclick="changeMonth(12)">&#10095;</div>
+    </div>
+
+    <table id="calendarTable">
+            <tr>
+                <th>Sun</th>
+                <th>Mon</th>
+                <th>Tue</th>
+                <th>Wed</th>
+                <th>Thu</th>
+                <th>Fri</th>
+                <th>Sat</th>
+            </tr>
+        <tbody id="calendar">
+        </tbody>
+    </table>
+    <div id="btn">
+    <button style="background: #a4a4a5; font-size: 22px; cursor: pointer; border-radius: 10px; width: 100px; height: 45px;">Cancel</button>
+    <button style="background: #7754f7; font-size: 22px; cursor: pointer; border-radius: 10px; width: 100px; height: 45px;">Apply</button>
+    </div>
+</div>
+</body>
+<script src="script.js"></script>
+</html>

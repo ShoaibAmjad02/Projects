@@ -1,0 +1,73 @@
+const questionElement = document.getElementById("question");
+
+Roman Urdu: "question" ID wale HTML element ko questionElement variable mein store kar raha hai. Ye element quiz ka sawaal dikhane ke liye use hoga.
+const answerButton = document.getElementById("answer-buttons");
+
+Roman Urdu: "answer-buttons" ID wale HTML element ko answerButton variable mein store kar raha hai. Ye element quiz ke jawab ke buttons ko rakhne ke liye use hota hai.
+const nextButton = document.getElementById("next-btn");
+
+Roman Urdu: "next-btn" ID wale HTML element ko nextButton variable mein store kar raha hai. Ye element next question ke liye button ke tor par use hota hai.
+let currentQuestionIndex = 0;
+
+Roman Urdu: currentQuestionIndex naam ka variable hai jo shuru mein 0 set kiya gaya hai. Ye variable batata hai ke abhi quiz ka kon sa sawaal dikhaya ja raha hai.
+let score = 0;
+
+Roman Urdu: score naam ka variable hai jo shuru mein 0 set kiya gaya hai. Ye variable user ke total score ko track karta hai.
+function startQuiz(){ ... }
+
+Roman Urdu: Ye function startQuiz naam se hai. Jab ye function call hota hai:
+currentQuestionIndex ko 0 pe set karta hai.
+score ko 0 pe set karta hai.
+nextButton ke andar "Next" likhta hai.
+showQuestion function ko call karta hai jo current question ko dikhata hai.
+Summary in Roman Urdu:
+
+const aur let variables ko define karte hain.
+document.getElementById method HTML document se specific elements ko select karta hai.
+function startQuiz() ek function hai jo quiz ko start karne ke liye initial settings ko configure karta hai aur next question dikhata hai.
+
+
+
+
+
+function showQuestion(){ ... }
+
+Roman Urdu: Ye showQuestion naam ka function hai jo quiz ka current sawaal dikhane ke liye use hota hai.
+resetState();
+
+Roman Urdu: resetState function ko call karta hai jo purane sawaal ke buttons aur states ko reset karta hai. Iska matlab hai ke pehle ke buttons hata diye jate hain aur nextButton ko chhupa diya jata hai.
+let currentQuestion = question[currentQuestionIndex];
+
+Roman Urdu: currentQuestion naam ka ek variable bana raha hai jo question array se current sawaal ko select karta hai. currentQuestionIndex variable ke value ke according.
+let questionNo = currentQuestionIndex + 1;
+
+Roman Urdu: questionNo variable ko currentQuestionIndex ki value se ek badha kar set karta hai. Isse sawaal ka number milta hai jo display par show hoga.
+questionElement.innerHTML = questionNo + "." + currentQuestion.question;
+
+Roman Urdu: questionElement ke innerHTML ko set karta hai taake current sawaal aur uska number dikhai de.
+currentQuestion.answer.forEach(answer => { ... });
+
+Roman Urdu: currentQuestion.answer array ke har answer ko iterate karta hai aur uske liye ek button create karta hai.
+const button = document.createElement("button");
+
+Roman Urdu: Naya button HTML element create karta hai.
+button.innerHTML = answer.text;
+
+Roman Urdu: Button ke andar text set karta hai jo answer.text se milta hai.
+button.classList.add("btn");
+
+Roman Urdu: Button ko "btn" naam ki class add karta hai. Ye CSS class button ka style define karti hai.
+answerButton.appendChild(button);
+
+Roman Urdu: answerButton element ke andar naye button ko append karta hai, taake button screen par dikhai de.
+if(answer.correct){ button.dataset.correct = answer.correct; }
+
+Roman Urdu: Agar answer.correct true hai, to button ke dataset mein correct attribute add karta hai. Ye attribute correct answer ko identify karta hai.
+button.addEventListener("click", selectAnswer);
+
+Roman Urdu: Button ko click event ke liye selectAnswer function ka listener add karta hai. Jab button click hoga, selectAnswer function execute hoga.
+Summary in Roman Urdu:
+
+showQuestion function quiz ka current sawaal aur uske jawab ke buttons ko dikhata hai.
+resetState purane buttons ko hata deta hai aur state ko reset kar deta hai.
+Naye buttons ko create karke, unhe answerButton element mein add karta hai aur unke click event ke liye listener attach karta hai.

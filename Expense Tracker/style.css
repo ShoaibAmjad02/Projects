@@ -1,0 +1,192 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #b1b1b1;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    margin-top: 130px;
+    margin-left: 400px;
+    width: 60%;
+    background-color: #f4f4f9;
+}
+h1 {
+    text-align: center;
+    margin-top: 15px;
+    color: #52d446;
+}
+
+h2 {
+    text-align: center;
+}
+td{
+    background: #fff;
+}
+.summary {
+    width: 500px;
+    height: 200px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+#check{
+    font-weight: 900;
+}
+#balance {
+    text-align: center;
+    font-size: 37px;
+    font-weight: 700;
+}
+
+.line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#total-income {
+    color: #52d446;
+}
+
+#total-expenses {
+    color: #f44336;
+}
+
+.vertical {
+    border-left: 2px solid black;
+    height: 60px;
+}
+
+p {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+#expenses {
+    padding-right: 100px;
+}
+
+#add-new {
+    padding-left: 5px;
+}
+#expenses, #add-new {
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+}
+#red{
+    color: red;
+    font-size: 30px;
+    font-weight: 300;
+}
+#green{
+    color: rgb(30, 255, 0);
+    font-size: 30px;
+    font-weight: 300;
+}
+#delete{
+    color: rgb(255, 0, 0);
+    font-size: 40px;
+    font-weight: 300;
+}
+.line1 {
+    display: flex;
+    justify-items: center;
+    margin-left: 100px;
+    width: 80%;
+    gap: 50px;
+    background: #ffffff;
+    margin-top: 20px; 
+}
+
+
+.vertical1 {
+    border-left: 5px solid black;
+}
+
+form {
+    width: 80%;
+    height: 350px;
+}
+
+form input,
+form select {
+    padding: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+    margin: 0 ;
+    font-size: 1rem;
+}
+
+form button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+#expenses {
+    display: flex;
+    justify-content: center;
+}
+
+table {
+    width: 500px;
+    margin: 0 45px;
+    background: #74ff7b;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table,
+th,
+td {
+    border: 2px solid #ddd;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+}
+
+tr.income {
+    background-color: #d4f8d4;
+}
+
+tr.expense {
+    background-color: #f8d4d4;
+}
+
+button.delete-btn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+button.delete-btn:hover {
+    background-color: #d32f2f;
+}
+
+.summary {
+    margin-top: 30px;
+    font-size: 1.2rem;
+}
+
+.summary p {
+    margin: 5px 0;
+}
+.table-section, .form-section {
+    margin-top: 10px; 
+}

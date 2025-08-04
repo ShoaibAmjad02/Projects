@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Budget Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="title">Budget Calculator</h1>
+  
+  <div>
+    <ul class="progress">
+      <li class="active" id="progress1">Income</li>
+      <li id="progress2">Housing</li>
+      <li id="progress3">Transportation</li>
+      <li id="progress4">Miscellaneous</li>
+      <li id="progress5">Savings</li>
+    </ul>
+  </div>
+  
+  <div class="clear"></div>
+  
+  <div class="row">
+    <div class="column">
+      <div class="steps">
+        <div id="step1">
+          <h2 class="stepName">Monthly Income</h2>
+          <form>
+            <input type="number" name="monthlyIncome" placeholder="Salary/Wages">
+            <input type="number" name="monthlyIncome" placeholder="Other">
+          </form>
+          <button class="next_button" id="income_button">Next</button>
+        </div>
+        
+        <div id="step2" class="hidden">
+          <h2 class="stepName">Housing Expenses</h2>
+          <form>
+            <input type="number" name="housingExpenses" placeholder="Mortgage/Rent">
+            <input type="number" name="housingExpenses" placeholder="Water/Gas/Electricity">
+            <input type="number" name="housingExpenses" placeholder="Cable/Internet">
+            <input type="number" name="housingExpenses" placeholder="Phone">
+            <input type="number" name="housingExpenses" placeholder="Other">
+          </form>
+          <button class="next_button" id="house_expenses_button">Next</button>
+          <button class="back_button" id="back_step1_button">Back</button>
+        </div>
+
+        <div id="step3" class="hidden">
+          <h2 class="stepName">Transportation Expenses</h2>
+          <form>
+            <input type="number" name="transportationExpenses" placeholder="Car Payment">
+            <input type="number" name="transportationExpenses" placeholder="Car Insurance">
+            <input type="number" name="transportationExpenses" placeholder="Gas">
+            <input type="number" name="transportationExpenses" placeholder="Other">
+          </form>
+          <button class="next_button" id="transportation_expenses_button">Next</button>
+          <button class="back_button" id="back_step2_button">Back</button>
+        </div>
+
+        <div id="step4" class="hidden">
+          <h2 class="stepName">Food & Miscellaneous</h2>
+          <form>
+            <input type="number" name="miscellaneousExpenses" placeholder="Groceries">
+            <input type="number" name="miscellaneousExpenses" placeholder="Clothing">
+            <input type="number" name="miscellaneousExpenses" placeholder="Entertainment">
+            <input type="number" name="miscellaneousExpenses" placeholder="Medical">
+            <input type="number" name="miscellaneousExpenses" placeholder="Pet">
+            <input type="number" name="miscellaneousExpenses" placeholder="Other">
+          </form>
+          <button class="next_button" id="miscellaneous_expenses_button">Next</button>
+          <button class="back_button" id="back_step3_button">Back</button>
+        </div>
+
+        <div id="step5" class="hidden">
+          <h2 class="stepName">Savings</h2>
+          <form>
+            <input type="number" name="savings" placeholder="Emergency Fund">
+            <input type="number" name="savings" placeholder="Investments">
+            <input type="number" name="savings" placeholder="Retirement">
+          </form>
+          <button class="next_button" id="savings_button">Next</button>
+          <button class="back_button" id="back_step4_button">Back</button>
+        </div>
+
+        <div id="finish" class="hidden">
+          <h2 class="stepName">Results:</h2>
+          <h2 id="finalResults"></h2>
+          <button class="reset_button" id="reset_button">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="column">
+      <div class="legend">
+        <div class="income">Monthly Income: <span id="income" class="val">$0</span></div>
+        <div><span class="housing">Housing: </span> <span id="housingExpenses" class="val">$0</span></div>
+        <div><span class="transportation">Transportation: </span><span id="transportationExpenses" class="val">$0</span></div>
+        <div><span class="miscellaneous">Miscellaneous: </span> <span id="miscellaneousExpenses" class="val">$0</span></div>
+        <div><span class="savings">Savings: </span><span id="savings" class="val">$0</span></div>
+        <div class="totalExpenses">Total Expenses: <span id="totalExpenses" class="val">$0</span></div>
+      </div>
+      <div class="pie"></div>
+    </div>
+  </div>
+
+  <script type="text/javascript" src="1.js"></script>
+</body>
+</html>
